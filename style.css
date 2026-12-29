@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf5ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+h1 {
+    color: #2463a6;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #3987d8;
+}
+
+button {
+    padding: 13px 18px;
+    background: #3987d8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2463a6;
+}
+
+#message {
+    color: #e05252;
+    margin-top: 15px;
+}
+
+.weather-card {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #f2f8ff;
+    border-radius: 15px;
+}
+
+.weather-card h2 {
+    color: #333;
+}
+
+.weather-card img {
+    width: 100px;
+    height: 100px;
+}
+
+#temperature {
+    font-size: 45px;
+    color: #2463a6;
+    margin: 5px 0;
+}
+
+#description {
+    color: #666;
+    text-transform: capitalize;
+    margin-bottom: 25px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.detail-box {
+    background: white;
+    padding: 12px 5px;
+    border-radius: 10px;
+}
+
+.detail-box span {
+    font-size: 22px;
+}
+
+.detail-box p {
+    font-size: 12px;
+    color: #777;
+    margin: 8px 0;
+}
+
+.detail-box h3 {
+    font-size: 15px;
+    color: #2463a6;
+}
+
+@media(max-width: 380px) {
+    .container {
+        padding: 20px 12px;
+    }
+
+    .details {
+        gap: 5px;
+    }
+
+    .detail-box h3 {
+        font-size: 13px;
+    }
+}
+
